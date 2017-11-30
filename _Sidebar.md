@@ -1,1 +1,0 @@
-[Minutes for TSC 7/9/2017](t)
