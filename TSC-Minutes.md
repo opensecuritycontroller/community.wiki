@@ -1,1 +1,1 @@
-* ## Meetings Notes for TSC on 7/9/2017
+[Notes for TSC 7/9/2017](7/9/2017)
