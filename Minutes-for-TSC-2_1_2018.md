@@ -5,7 +5,7 @@ Alana Post - LF
 Emanoel Xavier - Intel    
 Sudhir Appaji - Intel  
 Preeti Ganeshmohan - Intel  
-Cindy Spear - Intel
+Cindy Spear - Intel  
 Mark Iskra - Nuage
 
 
